@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "gimp",
+  "display_name": "GIMP 2.10",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/GIMP/2.10"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".config/GIMP/2.10",
+      "priority": 20
+    },
+    {
+      "variant": "flatpak",
+      "path": ".var/app/org.gimp.GIMP/config/GIMP/2.10",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "tmp/**",
+    "backups/**",
+    "swap/**"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Keeps brushes, palettes, plug-ins, scripts, and preferences while skipping temp data."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "documents",
+  "display_name": "Documents",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Documents"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Documents",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user document folder migration."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "downloads",
+  "display_name": "Downloads",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Downloads"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Downloads",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user downloads folder migration."
+  ]
+}

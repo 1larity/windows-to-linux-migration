@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "videos",
+  "display_name": "Videos",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Videos"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Videos",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user videos folder migration."
+  ]
+}

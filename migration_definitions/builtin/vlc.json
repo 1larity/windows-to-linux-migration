@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "vlc",
+  "display_name": "VLC",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/vlc"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".config/vlc",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "art/**",
+    "crashdump/**"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Keeps VLC settings and media library metadata while skipping artwork and crash dumps."
+  ]
+}

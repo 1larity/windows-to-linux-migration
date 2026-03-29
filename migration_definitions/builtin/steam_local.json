@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "steam_local",
+  "display_name": "Steam Local State",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Local/Steam"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".local/share/Steam",
+      "priority": 30
+    },
+    {
+      "variant": "snap",
+      "path": "snap/steam/common/.local/share/Steam",
+      "priority": 10
+    },
+    {
+      "variant": "native",
+      "path": ".steam/steam",
+      "priority": 40
+    },
+    {
+      "variant": "flatpak",
+      "path": ".var/app/com.valvesoftware.Steam/.local/share/Steam",
+      "priority": 20
+    }
+  ],
+  "include_globs": [
+    "local.vdf"
+  ],
+  "exclude_globs": [
+    "cefdata/**",
+    "htmlcache/**",
+    "widevine/**"
+  ],
+  "confidence": "medium",
+  "apply_mode": "merge",
+  "risk_flags": [
+    "steam_runtime_state"
+  ],
+  "notes": [
+    "Only the profile-local Steam state found under the Windows user profile.",
+    "This does not include Steam libraries installed elsewhere."
+  ]
+}

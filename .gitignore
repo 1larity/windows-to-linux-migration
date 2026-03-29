@@ -1,0 +1,25 @@
+# Ignore everything by default. This repo should only publish source and assets.
+*
+
+# Keep core project files.
+!.gitignore
+!AGENTS.md
+!README.md
+!pyproject.toml
+!w2llogo.png
+
+# Keep source, tests, and declarative migration definitions.
+!src/
+!src/**
+!tests/
+!tests/**
+!migration_definitions/
+!migration_definitions/**
+
+# Allow future repository metadata if added later.
+!.github/
+!.github/**
+
+# Never publish Python build/runtime cache files.
+__pycache__/
+*.pyc

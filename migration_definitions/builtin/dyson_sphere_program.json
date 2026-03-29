@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "dyson_sphere_program",
+  "display_name": "Dyson Sphere Program",
+  "kind": "game_save",
+  "windows_sources": [
+    {
+      "path": "Documents/Dyson Sphere Program"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "staging",
+      "path": ".local/share/win2linux-migrator/staging/dyson-sphere-program",
+      "priority": 10
+    }
+  ],
+  "include_globs": [
+    "Achievement/**",
+    "Blueprint/**",
+    "Blueprints/steam_autocloud.vdf",
+    "Property/**",
+    "Save/*.dsv",
+    "Save/**/*.dsv",
+    "options.xml"
+  ],
+  "detection": {
+    "steam_app_id": 1366540
+  },
+  "evidence": [
+    "steam_autocloud"
+  ],
+  "risk_flags": [
+    "game_specific_mapping_required"
+  ],
+  "confidence": "medium",
+  "apply_mode": "stage_only",
+  "handler": "dyson_sphere_program",
+  "notes": [
+    "Dyson Sphere Program stores meaningful state under Documents rather than the LocalLow log folder.",
+    "The local save tree includes Steam Auto-Cloud metadata via Blueprints/steam_autocloud.vdf.",
+    "The handler can promote this to a real Proton compatdata target when an installed Linux path is verifiable."
+  ]
+}

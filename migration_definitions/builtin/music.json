@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "music",
+  "display_name": "Music",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Music"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Music",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user music folder migration."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "libreoffice",
+  "display_name": "LibreOffice User Profile",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/LibreOffice/4/user"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".config/libreoffice/4/user",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "backup/**"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Targets the cross-platform LibreOffice user profile and skips document backup clutter."
+  ]
+}

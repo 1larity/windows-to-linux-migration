@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "desktop",
+  "display_name": "Desktop",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Desktop"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Desktop",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user document folder migration."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "cities_skylines_ii",
+  "display_name": "Cities: Skylines II",
+  "kind": "game_save",
+  "windows_sources": [
+    {
+      "path": "AppData/LocalLow/Colossal Order/Cities Skylines II"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "staging",
+      "path": ".local/share/win2linux-migrator/staging/cities-skylines-ii",
+      "priority": 50
+    }
+  ],
+  "include_globs": [
+    "Saves/**/*.cok",
+    "Saves/**/*.cok.cid",
+    "Settings.coc",
+    "UserState.coc",
+    "continue_game.json",
+    "game_data.json"
+  ],
+  "exclude_globs": [
+    ".cache/**",
+    "Logs/**",
+    "Player.log",
+    "Player-prev.log"
+  ],
+  "detection": {
+    "steam_app_id": 949230
+  },
+  "evidence": [
+    "steam_userdata"
+  ],
+  "risk_flags": [
+    "game_specific_mapping_required"
+  ],
+  "confidence": "medium",
+  "apply_mode": "stage_only",
+  "handler": "cities_skylines_ii",
+  "notes": [
+    "Cities: Skylines II has a real local save structure under the Windows profile.",
+    "Steam userdata evidence exists for app 949230.",
+    "The handler can promote this to a real Proton compatdata target when an installed Linux path is verifiable."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "audacity",
+  "display_name": "Audacity",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/audacity"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".config/audacity",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "openvino-model-cache/**",
+    "lastlog.txt"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Keeps settings, macros, and plugin config while skipping model cache and logs."
+  ]
+}

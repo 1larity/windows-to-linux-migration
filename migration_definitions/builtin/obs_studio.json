@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "obs_studio",
+  "display_name": "OBS Studio",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/obs-studio"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".config/obs-studio",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "logs/**",
+    "crashes/**",
+    "profiler_data/**",
+    "updates/**",
+    "plugin_config/win-capture/**"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Keeps scenes, profiles, and most plugin config while skipping logs, profilers, updater files, and the Windows-only capture plugin config."
+  ]
+}

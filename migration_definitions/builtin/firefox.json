@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "firefox",
+  "display_name": "Firefox Profile",
+  "kind": "app_config",
+  "windows_sources": [
+    {
+      "path": "AppData/Roaming/Mozilla/Firefox"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": ".mozilla/firefox",
+      "priority": 10
+    }
+  ],
+  "exclude_globs": [
+    "Crash Reports/**",
+    "Pending Pings/**",
+    "Background Tasks Profiles/**"
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Keeps Firefox profiles and profile metadata while skipping transient crash and ping data."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "pictures",
+  "display_name": "Pictures",
+  "kind": "documents",
+  "windows_sources": [
+    {
+      "path": "Pictures"
+    }
+  ],
+  "linux_targets": [
+    {
+      "variant": "native",
+      "path": "Pictures",
+      "priority": 10
+    }
+  ],
+  "confidence": "high",
+  "apply_mode": "merge",
+  "notes": [
+    "Standard user pictures folder migration."
+  ]
+}
