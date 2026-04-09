@@ -40,6 +40,13 @@ Current built-in definitions include:
 
 
 ## Usage
+Launch the wizard:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m win2linux_migrator.cli wizard
+```
+
+CLI
 
 Text output:
 
@@ -71,8 +78,4 @@ Apply selected items:
 PYTHONPATH=src .venv/bin/python -m win2linux_migrator.cli apply   --source "/media/stellaris/58A615CFA615AE8E/Users/stellaris"   --definition vlc   --definition libreoffice
 ```
 
-Launch the wizard:
 
-```bash
-PYTHONPATH=src .venv/bin/python -m win2linux_migrator.cli wizard
-```
