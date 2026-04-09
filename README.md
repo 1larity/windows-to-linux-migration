@@ -6,21 +6,21 @@ Definition-driven Python tooling for planning a Windows user-profile migration o
 
 Features
 
--   inventory standard user folders like `Desktop`, `Documents`, `Downloads`, `Pictures`, `Music`, and `Videos`
--   detect cross-platform app config for migrating.
--   identify Steam games.
--   resolve likely Linux targets using host-aware rules
--   generate dry-run plans and reports
--   apply selected migrations with conflict backups
+-   Inventory standard user folders like `Desktop`, `Documents`, `Downloads`, `Pictures`, `Music`, and `Videos`
+-   Detect cross-platform app config for migrating.
+-   Identify Steam games.
+-   Resolve likely Linux targets using host-aware rules
+-   Generate dry-run plans and reports
+-   Apply selected migrations with conflict backups
 
 ## Architecture
 
 The scanner is  driven by JSON migration definitions.
 
--   built-in definitions live under `migration_definitions/builtin`
--   the shared schema lives at `migration_definitions/schema-v1.json`
--   custom definition folders can be layered in with `--definitions-dir`
--   the engine handles definition loading, validation, scanning, target resolution, and reporting
+-   Built-in definitions live under `migration_definitions/builtin`
+-   The shared schema lives at `migration_definitions/schema-v1.json`
+-   Custom definition folders can be layered in with `--definitions-dir`
+-   The engine handles definition loading, validation, scanning, target resolution, and reporting
 
 Most migrations should be declarative. Python handlers are reserved for edge cases that are too complex to express safely in JSON alone.
 
@@ -28,7 +28,7 @@ Most migrations should be declarative. Python handlers are reserved for edge cas
 
 Current built-in definitions include:
 
--   standard document folders
+-   Standard document folders
 -   Steam local state
 -   Steam games
 -   VLC
